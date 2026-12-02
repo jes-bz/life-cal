@@ -2,7 +2,7 @@ name: Sync site policy after deployment
 
 on:
   workflow_run:
-    workflows: ["Deploy to Pages"]
+    workflows: ["Deploy to Cloudflare"]
     types: [completed]
     branches: [main]
 
